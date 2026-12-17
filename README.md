@@ -5,8 +5,8 @@
 ### Work, money and team — in one place.
 ### العمل والمال والفريق — في مكان واحد.
 
-![Version](https://img.shields.io/badge/version-2.2.0-c9a13b?style=for-the-badge)
-![Platforms](https://img.shields.io/badge/Android%20·%20Web%20·%20Windows%20·%20macOS-111827?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-2.3.0-c9a13b?style=for-the-badge)
+![Platforms](https://img.shields.io/badge/Android%20·%20Web%20·%20Windows%20·%20macOS%20·%20Linux-111827?style=for-the-badge)
 ![Arabic first](https://img.shields.io/badge/العربية%20·%20English-111827?style=for-the-badge)
 
 *«إن الله يحب إذا عمل أحدكم عملاً أن يتقنه»*
@@ -14,9 +14,10 @@
 <br>
 
 [**Open on the web**](https://itqan-dqg.pages.dev) &nbsp;·&nbsp;
-[**Android**](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-new-devices-arm64-v8a.apk) &nbsp;·&nbsp;
-[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-windows-x64.zip) &nbsp;·&nbsp;
-[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-macos.zip)
+[**Android**](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-new-devices-arm64-v8a.apk) &nbsp;·&nbsp;
+[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-windows-x64.zip) &nbsp;·&nbsp;
+[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-macos.zip) &nbsp;·&nbsp;
+[**Linux**](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-linux-x64.tar.gz)
 
 </div>
 
@@ -44,11 +45,11 @@
 
 ---
 
-## What's new in 2.2.0 · الجديد
+## What's new in 2.3.0 · الجديد
 
-Voice calls inside every chat · mentions, threads, polls and pins · scheduled messages · announcement channels · edit history.
+Real voice and video calls that ring · meetings and group calls inside ITQAN · much faster chat · voice message seek bar · a new elegant Home with charts · money setup wizard · correct totals everywhere · better Arabic and light mode.
 
-مكالمات صوتية داخل كل محادثة · الإشارات والسلاسل والاستطلاعات والتثبيت · جدولة الرسائل · قنوات الإعلانات · سجل التعديلات.
+مكالمات صوتية ومرئية حقيقية ترنّ · اجتماعات ومكالمات جماعية داخل إتقان · محادثات أسرع بكثير · شريط تنقل للرسائل الصوتية · رئيسية جديدة أنيقة برسوم بيانية · معالج إعداد المالية · مجاميع صحيحة في كل مكان · عربية أفضل ووضع فاتح أوضح.
 
 [Full release notes →](https://github.com/mohaaw/itqan-releases/releases/latest)
 
@@ -58,10 +59,11 @@ Voice calls inside every chat · mentions, threads, polls and pins · scheduled 
 
 | Device | File |
 |---|---|
-| Most Android phones (2017+) | [`arm64-v8a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-new-devices-arm64-v8a.apk) |
-| Older Android phones | [`armeabi-v7a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-old-devices-armeabi-v7a.apk) |
-| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-windows-x64.zip) |
-| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.2.0/itqan-2.2.0-macos.zip) |
+| Most Android phones (2017+) | [`arm64-v8a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-new-devices-arm64-v8a.apk) |
+| Older Android phones | [`armeabi-v7a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-old-devices-armeabi-v7a.apk) |
+| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-windows-x64.zip) |
+| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-macos.zip) |
+| Linux 64-bit (newest systems) | [`linux-x64.tar.gz`](https://github.com/mohaaw/itqan-releases/releases/download/v2.3.0/itqan-2.3.0-linux-x64.tar.gz) |
 | Any browser | [itqan-dqg.pages.dev](https://itqan-dqg.pages.dev) |
 
 Android 8.0 or newer. Once installed, ITQAN updates itself.
