@@ -15,8 +15,8 @@
 
 [**Open on the web**](https://itqan-dqg.pages.dev) &nbsp;·&nbsp;
 [**Android**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-new-devices-arm64-v8a.apk) &nbsp;·&nbsp;
-[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v2.4.0/itqan-2.4.0-windows-x64.zip) &nbsp;·&nbsp;
-[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v2.4.0/itqan-2.4.0-macos.zip) &nbsp;·&nbsp;
+[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-windows-x64.zip) &nbsp;·&nbsp;
+[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-macos.zip) &nbsp;·&nbsp;
 [**Linux**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-linux-x64.tar.gz)
 
 </div>
@@ -61,8 +61,8 @@ Full privacy between organisations · a Management tab for admins · Contact ITQ
 |---|---|
 | Most Android phones (2017+) | [`arm64-v8a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-new-devices-arm64-v8a.apk) |
 | Older Android phones | [`armeabi-v7a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-old-devices-armeabi-v7a.apk) |
-| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.4.0/itqan-2.4.0-windows-x64.zip) |
-| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.4.0/itqan-2.4.0-macos.zip) |
+| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-windows-x64.zip) |
+| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-macos.zip) |
 | Linux 64-bit (newest systems) | [`linux-x64.tar.gz`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-linux-x64.tar.gz) |
 | Any browser | [itqan-dqg.pages.dev](https://itqan-dqg.pages.dev) |
 
