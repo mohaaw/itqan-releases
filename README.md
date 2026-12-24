@@ -5,7 +5,7 @@
 ### Work, money and team — in one place.
 ### العمل والمال والفريق — في مكان واحد.
 
-![Version](https://img.shields.io/badge/version-2.5.0-c9a13b?style=for-the-badge)
+![Version](https://img.shields.io/badge/version-3.0.0-c9a13b?style=for-the-badge)
 ![Platforms](https://img.shields.io/badge/Android%20·%20Web%20·%20Windows%20·%20macOS%20·%20Linux-111827?style=for-the-badge)
 ![Arabic first](https://img.shields.io/badge/العربية%20·%20English-111827?style=for-the-badge)
 
@@ -14,10 +14,10 @@
 <br>
 
 [**Open on the web**](https://itqan-dqg.pages.dev) &nbsp;·&nbsp;
-[**Android**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-new-devices-arm64-v8a.apk) &nbsp;·&nbsp;
-[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-windows-x64.zip) &nbsp;·&nbsp;
-[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-macos.zip) &nbsp;·&nbsp;
-[**Linux**](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-linux-x64.tar.gz)
+[**Android**](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-new-devices-arm64-v8a.apk) &nbsp;·&nbsp;
+[**Windows**](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-windows-x64.zip) &nbsp;·&nbsp;
+[**macOS**](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-macos.zip) &nbsp;·&nbsp;
+[**Linux**](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-linux-x64.tar.gz)
 
 </div>
 
@@ -45,11 +45,11 @@
 
 ---
 
-## What's new in 2.5.0 · الجديد
+## What's new in 3.0.0 · الجديد
 
-Full privacy between organisations · a Management tab for admins · Contact ITQAN for owners · company and department descriptions · payroll for the owner only · stronger account security · many fixes.
+Clear approval rules · a warning before a task that must wait · camera photos, GIFs and stickers in chat · "Ending soon" for contracts and documents · Hijri dates · step-by-step wizards · invoices start as drafts · a faster start · encrypted saved sign-in · about 300 improved Arabic texts.
 
-خصوصية كاملة بين المؤسسات · تبويب «الإدارة» للمشرفين · «تواصل مع إتقان» للمالكين · أوصاف الشركات والأقسام · الرواتب للمالك فقط · أمان أقوى للحسابات · إصلاحات كثيرة.
+قواعد واضحة للموافقات · تنبيه قبل بدء مهمة تنتظر غيرها · صور الكاميرا والصور المتحركة والملصقات في المحادثات · قائمة «تنتهي قريبًا» للعقود والمستندات · تواريخ هجرية · معالجات خطوة بخطوة · الفواتير تبدأ كمسودات · بدء أسرع · تشفير بيانات الدخول المحفوظة · تحسين نحو 300 نص عربي.
 
 [Full release notes →](https://github.com/mohaaw/itqan-releases/releases/latest)
 
@@ -59,11 +59,11 @@ Full privacy between organisations · a Management tab for admins · Contact ITQ
 
 | Device | File |
 |---|---|
-| Most Android phones (2017+) | [`arm64-v8a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-new-devices-arm64-v8a.apk) |
-| Older Android phones | [`armeabi-v7a`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-old-devices-armeabi-v7a.apk) |
-| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-windows-x64.zip) |
-| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-macos.zip) |
-| Linux 64-bit (newest systems) | [`linux-x64.tar.gz`](https://github.com/mohaaw/itqan-releases/releases/download/v2.5.0/itqan-2.5.0-linux-x64.tar.gz) |
+| Most Android phones (2017+) | [`arm64-v8a`](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-new-devices-arm64-v8a.apk) |
+| Older Android phones | [`armeabi-v7a`](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-old-devices-armeabi-v7a.apk) |
+| Windows 10 / 11 | [`windows-x64.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-windows-x64.zip) |
+| macOS | [`macos.zip`](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-macos.zip) |
+| Linux 64-bit (newest systems) | [`linux-x64.tar.gz`](https://github.com/mohaaw/itqan-releases/releases/download/v3.0.0/itqan-3.0.0-linux-x64.tar.gz) |
 | Any browser | [itqan-dqg.pages.dev](https://itqan-dqg.pages.dev) |
 
 Android 8.0 or newer. Once installed, ITQAN updates itself.
