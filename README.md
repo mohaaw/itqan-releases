@@ -51,8 +51,8 @@ Reopen a closed task · choose who can see a task · contract templates and cont
 
 إعادة فتح المهام المغلقة · اختيار من يرى المهمة · قوالب العقود واعتمادها · إيصالات للمصروفات والفواتير والدفعات · الموافقات والطلبات دون إنترنت · البحث في المحادثة كاملة · الإشعار يفتح الرسالة نفسها · ملخّص يومي أو أسبوعي · الأوقات بصيغة ص/م · قائمة عمل أسرع.
 
-Android and Linux are on 3.2.0. The web stays on 3.1.0 for now, Windows and macOS on 3.0.1.
-أندرويد ولينكس على الإصدار 3.2.0، ويبقى الويب على 3.1.0 حاليًا، وويندوز وماك على 3.0.1.
+Android, web and Linux are on 3.2.0. Windows and macOS stay on 3.0.1 for now.
+أندرويد والويب ولينكس على الإصدار 3.2.0، ويبقى ويندوز وماك على 3.0.1 حاليًا.
 
 [Full release notes →](https://github.com/mohaaw/itqan-releases/releases/latest)
 
